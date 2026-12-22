@@ -2,7 +2,7 @@
 
 A relational database project for an online medical equipment store, built with **Microsoft SQL Server (T-SQL)**. The project demonstrates database design, data integrity, inventory workflows, transaction handling, and analytical queries.
 
-> **Portfolio project:** This repository currently contains the complete project bundle as `MediStore_Project.zip`. Download and extract the archive to access the SQL scripts, ER diagrams, report, and presentation.
+
 
 ## Project highlights
 
@@ -22,12 +22,12 @@ A relational database project for an online medical equipment store, built with 
 
 ## Repository contents
 
-After extracting `MediStore_Project.zip`, the project includes:
+The repository includes:
 
 | File / folder | Purpose |
 | --- | --- |
 | `MediStore_Project.sql` | Complete database setup script |
-| `scripts/` | Numbered scripts for running the project by topic |
+| `scripts/` | Numbered SQL scripts (also available inside the ZIP archive) |
 | `ER_Diagram.png` / `ER_Diagram.svg` | Entity-relationship diagram |
 | `MediStore_Project_Report_file.docx` | Project report |
 | `MediStore_Presentation.pptx` | Project presentation |
@@ -47,10 +47,10 @@ After extracting `MediStore_Project.zip`, the project includes:
 
 ## How to run
 
-1. Download and extract `MediStore_Project.zip`.
+1. Clone or download this repository.
 2. Open SQL Server Management Studio or Azure Data Studio and connect to a SQL Server instance.
-3. To run the complete setup, open `MediStore_Project.sql` and execute it.
-4. Alternatively, execute the scripts in the numbered order shown above.
+3. Open `MediStore_Project.sql` and execute it to create the full database.
+4. Alternatively, download and extract `MediStore_Project.zip`, then execute the numbered scripts in `scripts/` in order.
 5. Run the demo and check script to review the database behaviour.
 
 > **Important:** The full `MediStore_Project.sql` script drops and recreates the `MediStore_Project` database. Running it again can delete an existing database with that name. Use a disposable/local environment and back up any data you need before execution.
